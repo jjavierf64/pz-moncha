@@ -1,2 +1,2 @@
-# pz-moncha
-Costa Rican food inspired mod for project zomboid
+# Project Zomboid Mod: Moncha
+Costa Rican food inspired mod for project zomboid.
